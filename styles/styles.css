@@ -1392,6 +1392,9 @@ select {
 }
 
 .about-portrait {
+  width: 100%;
+  max-width: 17rem;
+  margin: 0 auto;
   padding: 0.5rem;
   border: 1px solid #e6d8e9;
   border-radius: 1rem;
@@ -1466,7 +1469,7 @@ select {
 
   .about-portrait {
     width: 80%;
-    max-width: 20rem;
+    max-width: 16rem;
     margin: 0 auto;
   }
 }

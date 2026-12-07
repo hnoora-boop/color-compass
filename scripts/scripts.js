@@ -18,10 +18,10 @@ const seasons = [
       { name: "Warm Brown", hex: "#7D5C3B" }
     ],
     advice: [
-      "Pair Turquoise with Sand, or wear Peach with Deep Navy. Add Vermilion or Golden Yellow as a lively accent.",
-      "If you color your hair, try honey, golden brown, or light copper highlights in a depth close to your natural color.",
-      "Try polished yellow gold, warm pearls, or a coral-colored accent near your face.",
-      "Try peach blush, a sheer coral lip, or a light golden-brown shadow. Choose the depth that suits your skin."
+      "Choose warm, bright, and fresh colors such as coral, peach, and golden yellow. These shades enhance your natural warmth and bring a lively glow to your complexion. Avoid overly dark or muted colors.",
+      "Golden blonde, honey brown, and soft copper enhance your natural warmth. Avoid overly ashy or blue-toned shades that may dull your complexion.",
+      "Yellow gold, champagne gold, and warm-toned gemstones complement your bright, warm coloring. Choose luminous finishes and delicate details.",
+      "Peach blush, coral lips, and warm champagne eyeshadow enhance your naturally fresh appearance. Opt for luminous finishes rather than heavy, dark makeup."
     ]
   },
   {
@@ -39,10 +39,10 @@ const seasons = [
       { name: "Light Gray", hex: "#D3D2D0" }
     ],
     advice: [
-      "Pair Powder Blue with Light Gray, or wear Rose Pink with Soft Brown. Add Cornflower Blue or Jade Green as an accent.",
-      "If you color your hair, explore cool beige, ash brown, or a soft neutral brown in a depth close to your natural color.",
-      "Try fine silver-tone pieces, pale pearls, or delicate white-metal details.",
-      "Try a muted rose lip, mauve blush, or a cool taupe shadow. Adjust the depth to match your skin."
+      "Choose cool, muted colors such as dusty rose, powder blue, and lavender. Soft color combinations complement your gentle coloring without overpowering your features. Avoid harsh contrasts and overly saturated colors.",
+      "Ash brown, cool beige, and muted blonde complement your soft, cool undertones. Avoid strongly golden, copper, or orange tones.",
+      "Silver, white gold, and soft pearls enhance your delicate, cool coloring. Choose refined designs with subtle shine rather than intensely yellow metals.",
+      "Dusty pink, mauve, and cool taupe create a naturally harmonious look. Keep the makeup softly blended, avoiding harsh lines and overly bright colors."
     ]
   },
   {
@@ -60,10 +60,10 @@ const seasons = [
       { name: "Dark Olive", hex: "#493F23" }
     ],
     advice: [
-      "Pair Olive with Ochre, or wear Apricot with Deep Teal. Add Burnt Orange as an accent and Dark Olive as a neutral.",
-      "If you color your hair, try warm chestnut, auburn, or deep caramel in a depth close to your natural color.",
-      "Try antique gold, bronze, copper, or warm amber.",
-      "Try terracotta blush, a brick-rose lip, or a bronze shadow. Choose a lighter or deeper version for your skin."
+      "Choose rich, earthy colors such as olive, terracotta, camel, and chocolate brown. These shades enhance your natural warmth and depth, creating a rich, harmonious appearance. Avoid icy pastels and neon colors.",
+      "Warm chestnut, auburn, caramel, and rich chocolate brown enhance your earthy coloring. Avoid overly cool or ashy shades.",
+      "Antique gold, bronze, copper, and amber complement your warm, rich undertones. Textured metals and earthy gemstones work particularly well.",
+      "Terracotta blush, cinnamon lips, and bronze eyeshadow enhance your natural warmth and depth. Choose rich, earthy shades rather than icy or blue-toned colors."
     ]
   },
   {
@@ -81,10 +81,10 @@ const seasons = [
       { name: "Espresso", hex: "#382215" }
     ],
     advice: [
-      "Pair Evergreen with Silver Gray, or wear Orchid with Deep Plum. Wine and Espresso add depth.",
-      "If you color your hair, explore cool dark brown or blue-black. Violet-black is a bolder option. Start with a depth close to your natural color.",
-      "Try bright silver, polished white gold, or a clear stone with a sharp sparkle.",
-      "Try a cool berry lip, a clear pink blush, or charcoal liner. Choose the intensity that works for your skin."
+      "Choose cool, highly saturated colors, deep jewel tones, and striking black-and-white combinations. These colors enhance your natural contrast and bring definition to your features. Avoid muted, yellow-toned, or dusty shades.",
+      "Cool dark brown, blue-black, and violet-toned black can enhance your natural contrast and create a polished, defined appearance. Avoid overly golden or orange-toned highlights.",
+      "Silver, platinum, white gold, and clear gemstones complement your cool, high-contrast coloring. Choose polished finishes and striking designs for a crisp, sophisticated look.",
+      "Cool red, berry, fuchsia, and plum shades enhance your natural contrast. Defined eyeliner and crisp makeup details can complement your features without creating a muddy appearance."
     ]
   }
 ];
