@@ -372,67 +372,67 @@ h1 em {
 }
 
 .spring span:nth-child(1) {
-  background-color: #f4a594;
+  background-color: #F4D1BD;
 }
 
 .spring span:nth-child(2) {
-  background-color: #e8b64e;
+  background-color: #E35537;
 }
 
 .spring span:nth-child(3) {
-  background-color: #94a95b;
+  background-color: #5F8434;
 }
 
 .spring span:nth-child(4) {
-  background-color: #59ada2;
+  background-color: #58BBC1;
 }
 
 .summer span:nth-child(1) {
-  background-color: #d09ba9;
+  background-color: #F1D2E4;
 }
 
 .summer span:nth-child(2) {
-  background-color: #adabd0;
+  background-color: #E18AB5;
 }
 
 .summer span:nth-child(3) {
-  background-color: #899eb5;
+  background-color: #4C80C0;
 }
 
 .summer span:nth-child(4) {
-  background-color: #56627e;
+  background-color: #2A7B5A;
 }
 
 .autumn span:nth-child(1) {
-  background-color: #d2a66e;
+  background-color: #E19A64;
 }
 
 .autumn span:nth-child(2) {
-  background-color: #a94f34;
+  background-color: #BC4A23;
 }
 
 .autumn span:nth-child(3) {
-  background-color: #737746;
+  background-color: #797343;
 }
 
 .autumn span:nth-child(4) {
-  background-color: #55382e;
+  background-color: #366531;
 }
 
 .winter span:nth-child(1) {
-  background-color: #d8eaff;
+  background-color: #D8AFCF;
 }
 
 .winter span:nth-child(2) {
-  background-color: #c32e69;
+  background-color: #592B35;
 }
 
 .winter span:nth-child(3) {
-  background-color: #2857a4;
+  background-color: #1E382B;
 }
 
 .winter span:nth-child(4) {
-  background-color: #22232e;
+  background-color: #423168;
 }
 
 .site-footer {
@@ -793,13 +793,23 @@ select {
   background: #faf0fa;
 }
 
-.full-photo img {
-  height: auto;
-  object-fit: contain;
+.example-list.wrist-examples {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
 }
 
-.full-photo {
-  grid-column: 1 / -1;
+.reference-photo.wrist-photo img {
+  height: 9rem;
+  object-fit: cover;
+}
+
+.wrist-photo {
+  min-width: 0;
+}
+
+.wrist-photo figcaption {
+  padding: 0.4rem;
+  font-size: 0.85rem;
 }
 
 /* Animal pictures */
@@ -865,6 +875,266 @@ select {
   margin-top: 0.25rem;
   color: #54414b;
   font-size: 0.85rem;
+}
+
+/* Skin undertone examples */
+.example-list.undertone-examples {
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.reference-photo.undertone-photo {
+  display: grid;
+  grid-template-columns: 58% 42%;
+  grid-column: 1 / -1;
+  align-items: center;
+  border: 0;
+  border-radius: 0.75rem;
+}
+
+.reference-photo.undertone-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+}
+
+.undertone-photo figcaption {
+  padding: 0.65rem;
+  font-size: 0.88rem;
+}
+
+.undertone-label {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  margin-bottom: 0.5rem;
+  border-radius: 2rem;
+  color: #252a32;
+}
+
+.undertone-warm .undertone-label {
+  background: #f6cb96;
+}
+
+.undertone-cool .undertone-label {
+  background: #edbec9;
+}
+
+.undertone-balanced .undertone-label {
+  background: #e7cabe;
+}
+
+.undertone-unsure .undertone-label {
+  background: #e7dde9;
+}
+
+.undertone-examples .example {
+  display: flex;
+  flex-direction: column;
+  grid-column: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  gap: 0.35rem;
+  text-align: center;
+  font-size: 0.78rem;
+}
+
+.undertone-examples .example-colors {
+  width: 100%;
+}
+
+.undertone-examples .example-colors span {
+  height: 1.75rem;
+  border-radius: 0.3rem;
+}
+
+/* Natural hair tone examples */
+.example-list.hair-examples {
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+}
+
+.reference-photo.hair-photo {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  gap: 0.55rem;
+  align-items: start;
+  padding: 0.75rem;
+  border: 0;
+}
+
+.reference-photo.hair-photo img {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  height: auto;
+  border-radius: 0.45rem;
+}
+
+.hair-photo figcaption {
+  grid-column: 2;
+  padding: 0;
+}
+
+.hair-label {
+  grid-column: 1;
+  grid-row: 1;
+  padding: 0.4rem 0.5rem;
+  border-radius: 1.5rem;
+  font-size: 0.88rem;
+  text-align: center;
+}
+
+.hair-warm .hair-label {
+  background: #f8d8c3;
+}
+
+.hair-cool .hair-label {
+  background: #efe3f3;
+}
+
+.hair-neutral .hair-label {
+  background: #efdfcf;
+}
+
+.hair-help {
+  padding: 1rem 0.25rem;
+  border-top: 1px solid #e3cbea;
+  border-bottom: 1px solid #e3cbea;
+}
+
+.hair-help strong {
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+/* Iris color examples */
+.example-list.eye-examples {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.7rem;
+}
+
+.reference-photo.eye-photo img {
+  width: 100%;
+  height: auto;
+}
+
+.eye-photo figcaption {
+  padding: 0.5rem;
+}
+
+.eye-photo .undertone-label {
+  display: block;
+  margin: 0 0 0.25rem;
+  padding: 0;
+  border-radius: 0;
+  font-size: 0.95rem;
+}
+
+/* Jewelry comparison */
+.example-list.metal-examples {
+  grid-template-columns: 1fr;
+  gap: 0.7rem;
+}
+
+.reference-photo.metal-photo {
+  border: 0;
+}
+
+.reference-photo.metal-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.65rem;
+}
+
+.metal-photo figcaption {
+  font-size: 0.85rem;
+}
+
+.metal-examples .example {
+  display: grid;
+  grid-template-columns: 5rem 1fr;
+  padding: 0.65rem;
+  gap: 0.8rem;
+  font-weight: 400;
+}
+
+.metal-examples .example strong {
+  display: block;
+  margin-bottom: 0.15rem;
+}
+
+.metal-examples .example-colors {
+  overflow: hidden;
+  border-radius: 0.3rem;
+}
+
+.metal-examples .example-colors span {
+  height: 2.2rem;
+}
+
+.metal-help {
+  padding: 0.8rem;
+  border-radius: 0.65rem;
+  background: #efe3f3;
+}
+
+.metal-help strong {
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+/* Clear and muted colors */
+.example-list.color-examples {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.65rem;
+}
+
+.color-intro {
+  grid-column: 1 / -1;
+  margin-bottom: 0.25rem;
+}
+
+.reference-photo.color-photo {
+  min-width: 0;
+}
+
+.reference-photo.color-photo img {
+  width: 100%;
+  height: auto;
+}
+
+.color-photo figcaption {
+  padding: 0.4rem;
+  font-size: 0.85rem;
+}
+
+.color-examples .example {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-column: auto;
+  padding: 0.6rem;
+  gap: 0.45rem;
+  font-size: 0.88rem;
+}
+
+.color-examples .example-colors {
+  overflow: hidden;
+  border-radius: 0.3rem;
+}
+
+.color-examples .example-colors span {
+  height: 1.8rem;
+}
+
+.color-examples .hair-help {
+  grid-column: 1 / -1;
+}
+
+@media screen and (min-width: 55rem) {
+  .quiz-layout.color-question {
+    grid-template-columns: 1fr 1.25fr;
+  }
 }
 
 /* Responsive layouts */
@@ -1046,3 +1316,52 @@ select {
 }
 
 
+
+
+
+/* Wear your colors photo cards */
+#styling-gallery {
+  max-width: 60rem;
+  margin: 1.25rem auto;
+  align-items: start;
+}
+
+#styling-gallery .reference-photo {
+  background: #fff;
+  border: 1px solid #e6d8e9;
+  padding: 0.75rem;
+  border-radius: 1rem;
+}
+
+#styling-gallery img {
+  height: 24rem;
+  object-fit: contain;
+  background: #fcf8fc;
+  border-radius: 0.6rem;
+}
+
+#styling-gallery figcaption {
+  padding: 0.85rem 0.25rem 0.25rem;
+  font-size: 0.95rem;
+}
+
+#styling-gallery.makeup-gallery {
+  grid-template-columns: 1fr 1.2fr;
+}
+
+#styling-gallery.makeup-gallery img {
+  height: 27rem;
+}
+
+@media (max-width: 42rem) {
+  #styling-gallery,
+  #styling-gallery.makeup-gallery {
+    grid-template-columns: 1fr;
+    max-width: 28rem;
+  }
+
+  #styling-gallery img,
+  #styling-gallery.makeup-gallery img {
+    height: 21rem;
+  }
+}

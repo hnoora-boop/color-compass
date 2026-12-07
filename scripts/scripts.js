@@ -7,14 +7,18 @@ const seasons = [
     name: "Spring",
     description: "Warm, clear color with a fresh, light touch.",
     swatches: [
-      { name: "Peach Coral", hex: "#F4A594" },
-      { name: "Golden Honey", hex: "#E8B64E" },
-      { name: "Apple Green", hex: "#94A95B" },
-      { name: "Clear Aqua", hex: "#59ADA2" },
-      { name: "Cream", hex: "#FFF0D7" }
+      { name: "Peach", hex: "#F4D1BD" },
+      { name: "Vermilion", hex: "#E35537" },
+      { name: "Golden Yellow", hex: "#EDB63D" },
+      { name: "Leaf Green", hex: "#5F8434" },
+      { name: "Turquoise", hex: "#58BBC1" },
+      { name: "Lavender", hex: "#997BB7" },
+      { name: "Deep Navy", hex: "#212F52" },
+      { name: "Sand", hex: "#D3C4A5" },
+      { name: "Warm Brown", hex: "#7D5C3B" }
     ],
     advice: [
-      "Try a cream shirt with clear aqua or peach coral. Add golden honey as an accent to keep the outfit light and lively.",
+      "Pair Turquoise with Sand, or wear Peach with Deep Navy. Add Vermilion or Golden Yellow as a lively accent.",
       "If you color your hair, try honey, golden brown, or light copper highlights in a depth close to your natural color.",
       "Try polished yellow gold, warm pearls, or a coral-colored accent near your face.",
       "Try peach blush, a sheer coral lip, or a light golden-brown shadow. Choose the depth that suits your skin."
@@ -24,16 +28,20 @@ const seasons = [
     name: "Summer",
     description: "Cool, muted color with soft transitions.",
     swatches: [
-      { name: "Dusty Rose", hex: "#D09BA9" },
-      { name: "Soft Lavender", hex: "#ADABD0" },
-      { name: "Rain Blue", hex: "#899EB5" },
-      { name: "Soft Navy", hex: "#56627E" },
-      { name: "Pearl Gray", hex: "#E9E8EC" }
+      { name: "Pale Pink", hex: "#F1D2E4" },
+      { name: "Rose Pink", hex: "#E18AB5" },
+      { name: "Berry Rose", hex: "#C34455" },
+      { name: "Powder Blue", hex: "#C1DCF0" },
+      { name: "Cornflower Blue", hex: "#4C80C0" },
+      { name: "Jade Green", hex: "#2A7B5A" },
+      { name: "Lemon", hex: "#ECEB6C" },
+      { name: "Soft Brown", hex: "#5D4A3B" },
+      { name: "Light Gray", hex: "#D3D2D0" }
     ],
     advice: [
-      "Wear dusty rose with rain blue, or pair soft navy with pearl gray for a gentler contrast near your face.",
+      "Pair Powder Blue with Light Gray, or wear Rose Pink with Soft Brown. Add Cornflower Blue or Jade Green as an accent.",
       "If you color your hair, explore cool beige, ash brown, or a soft neutral brown in a depth close to your natural color.",
-      "Try brushed silver, soft white gold, or gray pearls.",
+      "Try fine silver-tone pieces, pale pearls, or delicate white-metal details.",
       "Try a muted rose lip, mauve blush, or a cool taupe shadow. Adjust the depth to match your skin."
     ]
   },
@@ -41,14 +49,18 @@ const seasons = [
     name: "Autumn",
     description: "Warm, rich color with an earthy finish.",
     swatches: [
-      { name: "Camel", hex: "#D2A66E" },
-      { name: "Russet", hex: "#A94F34" },
-      { name: "Olive", hex: "#737746" },
-      { name: "Chestnut", hex: "#55382E" },
-      { name: "Oat", hex: "#EBD5B2" }
+      { name: "Apricot", hex: "#E19A64" },
+      { name: "Burnt Orange", hex: "#BC4A23" },
+      { name: "Oxblood", hex: "#5C1012" },
+      { name: "Olive", hex: "#797343" },
+      { name: "Forest Green", hex: "#366531" },
+      { name: "Deep Teal", hex: "#165253" },
+      { name: "Black Olive", hex: "#1B2618" },
+      { name: "Ochre", hex: "#AB813F" },
+      { name: "Dark Olive", hex: "#493F23" }
     ],
     advice: [
-      "Pair an olive jacket with an oat knit and a russet scarf. Camel and chestnut also make an easy tonal combination.",
+      "Pair Olive with Ochre, or wear Apricot with Deep Teal. Add Burnt Orange as an accent and Dark Olive as a neutral.",
       "If you color your hair, try warm chestnut, auburn, or deep caramel in a depth close to your natural color.",
       "Try antique gold, bronze, copper, or warm amber.",
       "Try terracotta blush, a brick-rose lip, or a bronze shadow. Choose a lighter or deeper version for your skin."
@@ -58,15 +70,19 @@ const seasons = [
     name: "Winter",
     description: "Cool, clear color with strong contrast.",
     swatches: [
-      { name: "Ice Blue", hex: "#D8EAFF" },
-      { name: "Fuchsia", hex: "#C32E69" },
-      { name: "Cobalt", hex: "#2857A4" },
-      { name: "Ink", hex: "#22232E" },
-      { name: "Pure White", hex: "#FFFFFF" }
+      { name: "Orchid", hex: "#D8AFCF" },
+      { name: "Brick Red", hex: "#993D38" },
+      { name: "Wine", hex: "#592B35" },
+      { name: "Citron", hex: "#DAD229" },
+      { name: "Evergreen", hex: "#1E382B" },
+      { name: "Deep Plum", hex: "#423168" },
+      { name: "Mist Gray", hex: "#C5D1C7" },
+      { name: "Silver Gray", hex: "#9E9E9E" },
+      { name: "Espresso", hex: "#382215" }
     ],
     advice: [
-      "Put cobalt or fuchsia against ink or pure white. Try placing the clearest color close to your face.",
-      "If you color your hair, explore cool espresso, cool dark brown, or a cool toner that works with your natural depth.",
+      "Pair Evergreen with Silver Gray, or wear Orchid with Deep Plum. Wine and Espresso add depth.",
+      "If you color your hair, explore cool dark brown or blue-black. Violet-black is a bolder option. Start with a depth close to your natural color.",
       "Try bright silver, polished white gold, or a clear stone with a sharp sparkle.",
       "Try a cool berry lip, a clear pink blush, or charcoal liner. Choose the intensity that works for your skin."
     ]
@@ -92,77 +108,57 @@ const questions = [
   },
   {
     title: "Which undertone do you notice in your skin?",
-    help: "In indirect daylight, look for a tint such as gold or rose. Skin can be light or deep with any undertone.",
-    guide: "Undertones at different depths",
-    note: "Warm, cool, and balanced undertones can occur at any skin depth. Photos show varied appearances; check your own bare skin in even daylight.",
+    help: "In indirect daylight, look at your bare cheek and neck. Choose the description closest to the tint you notice, or select Unsure.",
+    guide: "Compare skin undertones",
+    note: "These illustrations compare tint at lighter and deeper skin depths. Compare your bare skin in even daylight.",
     examples: [
-      { name: "Warm", colors: ["#E9B48E", "#C68C5C", "#794833"] },
-      { name: "Cool", colors: ["#E8B5B7", "#B78082", "#704754"] },
-      { name: "Balanced", colors: ["#E6BAA8", "#B58B76", "#745448"] }
+      { name: "Warm (yellow / golden)", colors: ["#F6CB96"] },
+      { name: "Cool (rosy / pink)", colors: ["#EDBEC9"] },
+      { name: "Balanced (neutral)", colors: ["#C3AAA1"] },
+      { name: "Unsure (not clear)", colors: ["#E7DDE9"] }
     ],
     options: [
-      { label: "Warm, with a golden or peach tint", points: [2, 0, 2, 0], clue: "a golden or peach undertone" },
-      { label: "Cool, with a rosy or reddish tint", points: [0, 2, 0, 2], clue: "a rosy or reddish undertone" },
-      { label: "Balanced or hard to place", points: [0, 0, 0, 0] }
+      { label: "Warm, with a golden, yellow, or peach tint", points: [2, 0, 2, 0], clue: "a golden or peach undertone" },
+      { label: "Cool, with a rosy, pink, or reddish tint", points: [0, 2, 0, 2], clue: "a rosy or reddish undertone" },
+      { label: "Balanced, with mixed tones or no strong tint", points: [0, 0, 0, 0] }
     ]
   },
   {
     title: "What tone is your natural hair?",
-    help: "Look at your roots in daylight. Pick the description that fits the tone you see.",
-    guide: "Natural hair tones",
-    note: "Warm, cool, or neutral tones can occur in straight, wavy, curly, or coily hair at any depth. Use your natural roots.",
-    examples: [
-      { name: "Golden / copper", colors: ["#D5AB63", "#A8663F", "#543229"] },
-      { name: "Ash / cool", colors: ["#C1B1A0", "#87786F", "#40363D"] },
-      { name: "Neutral", colors: ["#BEA287", "#795D4B", "#49362C"] }
-    ],
+    help: "Look at your natural roots in daylight. Compare their underlying tone with the examples, then choose Warm, Cool, Neutral, or Unsure.",
+    guide: "Natural Hair Tone Examples",
+    note: "These are illustrative examples. Focus on the underlying tone of your natural roots. Hair can be light or dark, straight, wavy, curly, or coily with any tone.",
+    tip: "If you cannot clearly identify a warm or cool tone, it is okay to select Unsure.",
+    examples: [],
     options: [
-      { label: "Golden, coppery, or warm brown", points: [1, 0, 1, 0], clue: "warm hair tones" },
-      { label: "Ashy, cool brown, or blue-black", points: [0, 1, 0, 1], clue: "cool hair tones" },
-      { label: "Neutral, mixed, or neither description", points: [0, 0, 0, 0] }
+      { label: "Warm: golden, coppery, or warm brown", points: [1, 0, 1, 0], clue: "warm hair tones" },
+      { label: "Cool: ashy, cool brown, or blue-black", points: [0, 1, 0, 1], clue: "cool hair tones" },
+      { label: "Neutral: balanced tones, without strong warmth or coolness", points: [0, 0, 0, 0] }
     ]
   },
   {
-    title: "What do you notice in your eye color?",
-    help: "Look closely at your iris in indirect daylight. Think about the overall color and any hints of warmth or coolness.",
-    guide: "Iris color examples",
-    note: "Brown, hazel, green, and blue eyes can have a range of tones. Look for the closest impression.",
-    examples: [
-      { name: "Amber / warm", colors: ["#AB7445", "#936038", "#654233"] },
-      { name: "Gray / cool", colors: ["#7596AB", "#8D9C99", "#594C50"] },
-      { name: "Mixed", colors: ["#77846F", "#8F7354", "#635044"] }
-    ],
+    title: "Which iris color is closest to yours?",
+    help: "In indirect daylight, look at the colored ring around your pupil. Choose the closest match, or select Unsure.",
+    guide: "Iris Color Examples",
+    note: "Iris colors vary continuously. These images show broad visual groups; choose Unsure if none is a close match.",
+    examples: [],
     options: [
-      { label: "Golden flecks, amber, or a warm brown or hazel", points: [1, 0, 1, 0], clue: "warm iris tones" },
-      { label: "Gray, blue, or a cool green or brown", points: [0, 1, 0, 1], clue: "cool iris tones" },
-      { label: "A mix of warm and cool tones", points: [0, 0, 0, 0] }
-    ]
-  },
-  {
-    title: "How much contrast do your features have?",
-    help: "Compare the lightness and darkness of your hair, skin, and eyes. A black-and-white photo can help you judge.",
-    guide: "Light and dark contrast",
-    note: "Compare the distance between the lightest and darkest blocks in each group.",
-    examples: [
-      { name: "Gentle", colors: ["#CBC5C3", "#B2ADAD", "#918C90"] },
-      { name: "Moderate", colors: ["#DDD7D3", "#9F928D", "#635956"] },
-      { name: "Strong", colors: ["#E8E7E9", "#A29FA3", "#28252B"] }
-    ],
-    options: [
-      { label: "Gentle contrast", points: [0, 2, 1, 0], clue: "gentle facial contrast" },
-      { label: "Moderate contrast", points: [1, 1, 1, 0], clue: "moderate facial contrast" },
-      { label: "Strong contrast", points: [0, 0, 0, 2], clue: "strong facial contrast" }
+      { label: "Amber (golden / copper)", points: [1, 0, 1, 0], clue: "an amber iris color" },
+      { label: "Blue / gray", points: [0, 1, 0, 1], clue: "a blue or gray iris color" },
+      { label: "Hazel (green + brown)", points: [0, 0, 0, 0] },
+      { label: "Brown / dark brown", points: [0, 0, 0, 0] }
     ]
   },
   {
     title: "Which jewelry do you prefer near your face?",
     help: "If you have both metals, hold them near your face in the same lighting. Which looks more in harmony with your features?",
     guide: "Metal tones",
-    note: "Try comparing simple pieces with a similar shine so the metal color is easier to judge.",
+    note: "Compare simple pieces with a similar shine in the same lighting.",
+    tip: "If you cannot tell which metal you prefer, choose Unsure.",
     examples: [
-      { name: "Gold", colors: ["#E8CC7D", "#C39944"] },
-      { name: "Silver", colors: ["#DDE1E5", "#9AA6B3"] },
-      { name: "Both", colors: ["#D5AF58", "#BEC7D0"] }
+      { name: "Gold", description: "Looks warmer or more harmonious.", colors: ["#E8CC7D", "#C39944"] },
+      { name: "Silver / white gold", description: "Looks clearer or brighter.", colors: ["#DDE1E5", "#9AA6B3"] },
+      { name: "Both", description: "Both metals look equally balanced.", colors: ["#D5AF58", "#BEC7D0"] }
     ],
     options: [
       { label: "Yellow gold", points: [2, 0, 2, 0], clue: "a preference for yellow gold" },
@@ -171,18 +167,19 @@ const questions = [
     ]
   },
   {
-    title: "How do bright colors look on you?",
-    help: "Hold a clear color and a softer color next to your face in the same light. Which one feels more at home on you?",
-    guide: "Clear and muted colors",
-    note: "Try comparing pieces with a similar depth, such as a clear pink and a dusty pink.",
+    title: "Which colors look better on you?",
+    help: "Compare a bright, clear color and a softer, muted color near your face in the same light. Which feels more natural and flattering?",
+    guide: "Clear vs. Muted Colors",
+    intro: "Each pair shows clear colors on the left and muted colors on the right. Compare the color intensity near the face.",
+    note: "Try fabrics near your face in the same daylight. These examples illustrate color intensity.",
+    tip: "If the difference is hard to judge, choose Unsure.",
     examples: [
-      { name: "Clear", colors: ["#DA407C", "#4282C8", "#49A68F"] },
-      { name: "Muted", colors: ["#AD7287", "#6E829D", "#7B9388"] },
-      { name: "Between", colors: ["#C86287", "#5F83AA", "#5B9F8B"] }
+      { name: "Clear Colors", description: "More saturated and vivid.", colors: ["#E71E72", "#2779CB", "#189778", "#EEAD25"] },
+      { name: "Muted Colors", description: "Softer and less saturated.", colors: ["#C28DA4", "#7A95B5", "#9EAD9D", "#D9C3A1"] }
     ],
     options: [
-      { label: "Clear, bright colors feel natural", points: [3, 0, 0, 3], clue: "a preference for clear colors" },
-      { label: "Softer, muted colors feel natural", points: [0, 3, 3, 0], clue: "a preference for muted colors" },
+      { label: "Clear, bright colors feel more natural", points: [3, 0, 0, 3], clue: "a preference for clear colors" },
+      { label: "Softer, muted colors feel more natural", points: [0, 3, 3, 0], clue: "a preference for muted colors" },
       { label: "Both feel equally natural", points: [0, 0, 0, 0] }
     ]
   }
@@ -195,176 +192,227 @@ const unsureOption = { label: "Unsure", points: [0, 0, 0, 0] };
 const quizPhotos = [
   [
     {
-      "file": "wrist",
-      "caption": "Look at the inner wrist, where small blue-looking veins may show through the skin."
+      file: "veins-cool",
+      caption: "Cool · Blue or purple veins."
     },
     {
-      "file": "undertone-guide",
-      "caption": "Four wrist examples from GRWM Cosmetics. Compare the original guide’s blue/purple, mixed, green/olive, and olive appearances."
+      file: "veins-warm",
+      caption: "Warm · Green veins."
+    },
+    {
+      file: "veins-neutral",
+      caption: "Neutral · Blue-green veins."
     }
   ],
   [
-    {
-      "file": "hair",
-      "caption": "Lighter skin example. Observe the cheek and neck separately from hair color."
-    },
-    {
-      "file": "portrait-deep",
-      "caption": "Deeper skin example. Look across the cheek, jaw, and neck. Skin depth and undertone are separate features."
-    },
-    {
-      "file": "portrait-curls",
-      "caption": "Medium skin example photographed outdoors. Compare your own skin in even daylight."
-    },
-    {
-      "file": "portrait-straight",
-      "caption": "Another skin-depth example. Warm background lighting can add a tint, so check yourself away from colored reflections."
-    },
-    {
-      "file": "makeup",
-      "caption": "A makeup example. Blush, foundation, and studio light change the visible tint; use bare skin for your answer."
-    }
+    {"file": "undertone-warm", "label": "Warm", "caption": "A golden, yellow, or peach tint to the skin. Look for this tint across your cheek and neck."},
+    {"file": "undertone-cool", "label": "Cool", "caption": "A rosy, pink, or reddish tint to the skin."},
+    {"file": "undertone-balanced", "label": "Balanced", "caption": "A mix of warm and cool tones, or no strong tint."},
+    {"file": "undertone-unsure", "label": "Unsure", "caption": "You cannot clearly see a warm or cool tint, or it changes in different lighting."}
+  ],
+  [
+    {"file": "hair-warm", "label": "Warm Tones", "caption": "Examples: golden blonde, copper red, chestnut brown, warm dark brown."},
+    {"file": "hair-cool", "label": "Cool Tones", "caption": "Examples: ash blonde, ash brown, cool dark brown, blue-black."},
+    {"file": "hair-neutral", "label": "Neutral Tones", "caption": "Examples: beige blonde, natural brown, medium brown, soft black."}
+  ],
+  [
+    {"file": "iris-amber", "label": "Amber", "caption": "Golden or copper-colored iris."},
+    {"file": "iris-blue-gray", "label": "Blue / Gray", "caption": "Blue or gray iris."},
+    {"file": "iris-hazel", "label": "Hazel", "caption": "A mix of green and brown."},
+    {"file": "iris-brown", "label": "Brown", "caption": "Brown to dark brown iris."}
   ],
   [
     {
-      "file": "hair-copper",
-      "caption": "Copper hair example. Look for red or golden reflections near your own roots."
-    },
-    {
-      "file": "hair",
-      "caption": "Lighter blonde hair example. Observe whether your own roots look golden, neutral, or ashy."
-    },
-    {
-      "file": "portrait-deep",
-      "caption": "Very dark, closely cropped hair. A dark depth can have warm, cool, or neutral reflections."
-    },
-    {
-      "file": "portrait-straight",
-      "caption": "Dark straight hair example. Compare the root area, away from highlights."
-    },
-    {
-      "file": "portrait-curls",
-      "caption": "Curly hair with lighter highlights. Judge natural roots separately from colored lengths."
-    },
-    {
-      "file": "portrait-long-curls",
-      "caption": "Long dark curls example. Texture and hair depth are separate from warm or cool tone."
+      file: "metal-comparison",
+      caption: "Silver-toned bracelets (left) and gold-toned bracelets (right)."
     }
   ],
   [
-    {
-      "file": "eye-brown",
-      "caption": "Brown iris with amber detail. Look within the colored ring around the pupil."
-    },
-    {
-      "file": "eye-blue",
-      "caption": "Blue iris with gray detail. Compare the overall impression and the small color variations."
-    },
-    {
-      "file": "eye-green",
-      "caption": "Green iris with golden detail near the pupil. Mixed tones can occur in the same eye."
-    },
-    {
-      "file": "portrait-deep",
-      "caption": "Dark brown eyes in a portrait. Deep irises may need soft daylight to show their detail."
-    }
-  ],
-  [
-    {
-      "file": "hair",
-      "caption": "Compare hair, skin, and eyes in a lighter-haired portrait. Judge their lightness difference."
-    },
-    {
-      "file": "portrait-deep",
-      "caption": "Compare the hair, skin, and eyes in a deeper-skinned portrait. Look at the difference between features."
-    },
-    {
-      "file": "portrait-straight",
-      "caption": "Dark hair and lighter skin. Compare the darkest hair with the cheek in even light."
-    },
-    {
-      "file": "portrait-curls",
-      "caption": "Lighter highlights around the face change the visible contrast. Use your natural roots as a guide."
-    },
-    {
-      "file": "portrait-long-curls",
-      "caption": "A long-haired portrait. Compare the face and hair separately from the patterned shirt and background."
-    },
-    {
-      "file": "portrait-short-curls",
-      "caption": "Black-and-white reference. Use this image only to compare light and dark values."
-    }
-  ],
-  [
-    {
-      "file": "gold",
-      "caption": "Yellow gold and pearls. Try a small gold piece near your face."
-    },
-    {
-      "file": "silver",
-      "caption": "A delicate necklace near the face. Compare your own gold and silver pieces in the same light."
-    },
-    {
-      "file": "portrait-deep",
-      "caption": "Small earrings beside deeper skin. Compare metal color near your own face using similar-sized pieces."
-    },
-    {
-      "file": "flatlay",
-      "caption": "Fine gold details and pale accessories. Compare the finish as well as the metal color."
-    }
-  ],
-  [
-    {
-      "file": "pink-look",
-      "caption": "A soft pink knit gives a muted color impression."
-    },
-    {
-      "file": "makeup",
-      "caption": "A clearer pink makeup accent. Compare similar depths of pink near your own face."
-    },
-    {
-      "file": "portrait-curls",
-      "caption": "A red lip against a dark outfit. Observe a clear accent separately from the neutral clothing."
-    },
-    {
-      "file": "portrait-long-curls",
-      "caption": "A colorful patterned shirt on a dark-haired person. For your own comparison, try one solid color at a time."
-    }
+    {"file": "colors-red", "caption": "Bright red / dusty rose"},
+    {"file": "colors-blue", "caption": "Cobalt / slate blue"},
+    {"file": "colors-green", "caption": "Emerald / sage green"},
+    {"file": "colors-yellow", "caption": "Golden yellow / beige"},
+    {"file": "colors-pink", "caption": "Hot pink / dusty mauve"},
+    {"file": "colors-purple", "caption": "Violet / muted lavender"}
   ]
 ];
 questions.forEach((question, index) => {
   question.photos = quizPhotos[index];
 });
 
-const clothingPhotos = [
-  { file: "pink-look", caption: "Soft pink knitwear. Use your season’s swatches to choose the warmth and depth." },
-  { file: "silver", caption: "A pale pink top paired with a delicate necklace." }
-];
-const warmHair = [
-  { file: "hair-copper", caption: "Copper warmth and a soft, natural texture." },
-  { file: "hair", caption: "Blonde depth reference. Compare the tone with your natural roots." }
-];
-const coolHair = [
-  { file: "hair", caption: "Blonde depth reference. Ask for the cool or neutral tone described below." },
-  { file: "makeup", caption: "Dark hair creates a stronger frame around the face." }
-];
-const warmJewelry = [
-  { file: "gold", caption: "Gold and pearl pieces in different shapes and finishes." },
-  { file: "flatlay", caption: "Delicate gold details paired with soft pink." }
-];
-const coolJewelry = [
-  { file: "silver", caption: "A delicate necklace worn close to the face." },
-  { file: "gold", caption: "Compare metal finishes and pearl details before choosing your own piece." }
-];
-const makeupPhotos = [
-  { file: "makeup", caption: "Pink eye makeup, a softly defined cheek, and a glossy lip." },
-  { file: "lipstick", caption: "Pink lip gloss texture. Use the advice below to choose your season’s shade." }
+// Two references for each category: clothing, hair, jewelry, and makeup.
+const stylingPhotos = [
+  [
+    [
+      {
+        "file": "wear-spring-clothing-1",
+        "caption": "Golden yellow knit with warm ivory. A light, sunny outfit."
+      },
+      {
+        "file": "wear-spring-clothing-2",
+        "caption": "Coral pink with olive. Keep the colors warm and fresh."
+      }
+    ],
+    [
+      {
+        "file": "wear-spring-hair-1",
+        "caption": "Golden blonde with a warm, buttery finish."
+      },
+      {
+        "file": "wear-spring-hair-2",
+        "caption": "Honey blonde with soft golden highlights."
+      }
+    ],
+    [
+      {
+        "file": "wear-spring-jewelry-1",
+        "caption": "Yellow-gold layers with warm-toned details."
+      },
+      {
+        "file": "wear-spring-jewelry-2",
+        "caption": "Delicate gold and pale, luminous accents."
+      }
+    ],
+    [
+      {
+        "file": "wear-spring-makeup-1",
+        "caption": "Peach blush, a warm pink lip, and softly defined eyes."
+      },
+      {
+        "file": "wear-spring-makeup-2",
+        "caption": "Peach, coral, and golden beige. Use the shades as color references."
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "file": "wear-summer-clothing-1",
+        "caption": "Powder blue, dusty pink, and soft cream. A gentle color mix."
+      },
+      {
+        "file": "wear-summer-clothing-2",
+        "caption": "A pale blue top with light neutral details."
+      }
+    ],
+    [
+      {
+        "file": "wear-summer-hair-1",
+        "caption": "Ash brown with a soft gray undertone."
+      },
+      {
+        "file": "wear-summer-hair-2",
+        "caption": "Muted beige brown with a gentle, neutral-cool finish."
+      }
+    ],
+    [
+      {
+        "file": "wear-summer-jewelry-1",
+        "caption": "Fine silver-tone layers with pale, reflective details."
+      },
+      {
+        "file": "wear-summer-jewelry-2",
+        "caption": "Pale pearls and a silver-tone pendant for a softer finish."
+      }
+    ],
+    [
+      {
+        "file": "wear-summer-makeup-1",
+        "caption": "Muted rosy lips and softly blended pink eye makeup."
+      },
+      {
+        "file": "wear-summer-makeup-2",
+        "caption": "Dusty rose, mauve, and cool taupe. Keep the edges softly blended."
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "file": "wear-autumn-clothing-1",
+        "caption": "Olive knit with dark denim. An earthy everyday combination."
+      },
+      {
+        "file": "wear-autumn-clothing-2",
+        "caption": "Warm brown with a golden patterned top. Rich, tonal layers."
+      }
+    ],
+    [
+      {
+        "file": "wear-autumn-hair-1",
+        "caption": "Auburn detail with a rich red-brown base."
+      },
+      {
+        "file": "wear-autumn-hair-2",
+        "caption": "Deep chestnut-red waves. Compare the warmth in daylight."
+      }
+    ],
+    [
+      {
+        "file": "wear-autumn-jewelry-1",
+        "caption": "Golden metal and an amber-colored pendant."
+      },
+      {
+        "file": "wear-autumn-jewelry-2",
+        "caption": "Rich gold-tone rings and warm brown styling."
+      }
+    ],
+    [
+      {
+        "file": "wear-autumn-makeup-1",
+        "caption": "Warm brown eyes, a peach-brown cheek, and a rose-brown lip."
+      },
+      {
+        "file": "wear-autumn-makeup-2",
+        "caption": "Terracotta, caramel, and brown rose. Adjust the depth to your skin."
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "file": "wear-winter-clothing-1",
+        "caption": "A deep berry top with dark denim. A crisp, simple pairing."
+      },
+      {
+        "file": "wear-winter-clothing-2",
+        "caption": "Deep plum with black accessories. Keep the color rich and defined."
+      }
+    ],
+    [
+      {
+        "file": "wear-winter-hair-1",
+        "caption": "Glossy blue-black with a cool reflective finish."
+      },
+      {
+        "file": "wear-winter-hair-2",
+        "caption": "Violet-black for a deeper, cool-toned color option."
+      }
+    ],
+    [
+      {
+        "file": "wear-winter-jewelry-1",
+        "caption": "A silver-tone setting with a black-and-clear pendant."
+      },
+      {
+        "file": "wear-winter-jewelry-2",
+        "caption": "Clear pear-cut stones in a rhodium-plated setting."
+      }
+    ],
+    [
+      {
+        "file": "wear-winter-makeup-1",
+        "caption": "A cool berry-red lip with defined gray-brown eyes."
+      },
+      {
+        "file": "wear-winter-makeup-2",
+        "caption": "Cool pink lips and charcoal eye definition."
+      }
+    ]
+  ]
 ];
 seasons.forEach((season, index) => {
-  season.photos = [clothingPhotos, coolHair, coolJewelry, makeupPhotos];
-  if (index === 0 || index === 2) {
-    season.photos = [clothingPhotos, warmHair, warmJewelry, makeupPhotos];
-  }
+  season.photos = stylingPhotos[index];
 });
 
 
@@ -429,6 +477,10 @@ function goHome() {
 // Clear the old answers, then print the current question.
 function showQuestion() {
   const question = questions[questionIndex];
+  quiz.className = "container screen quiz-layout";
+  if (questionIndex === 5) {
+    quiz.className = "container screen quiz-layout color-question";
+  }
   const questionNumber = questionIndex + 1;
   questionTitle.textContent = question.title;
   questionHelp.textContent = question.help;
@@ -478,18 +530,76 @@ function showExamples(question) {
   visualTitle.textContent = question.guide;
   visualNote.textContent = question.note;
   exampleList.innerHTML = "";
+  exampleList.className = "example-list";
+  if (questionIndex === 0) {
+    exampleList.className = "example-list wrist-examples";
+  }
+  if (questionIndex === 1) {
+    exampleList.className = "example-list undertone-examples";
+  }
+  if (questionIndex === 2) {
+    exampleList.className = "example-list hair-examples";
+  }
+  if (questionIndex === 3) {
+    exampleList.className = "example-list eye-examples";
+  }
+  if (questionIndex === 4) {
+    exampleList.className = "example-list metal-examples";
+  }
+  if (questionIndex === 5) {
+    exampleList.className = "example-list color-examples";
+  }
+  if (question.intro) {
+    const intro = document.createElement("p");
+    intro.className = "color-intro";
+    intro.textContent = question.intro;
+    exampleList.appendChild(intro);
+  }
   question.photos.forEach((photo) => {
     const figure = document.createElement("figure");
     figure.className = "reference-photo";
     const image = document.createElement("img");
-    if (photo.file === "undertone-guide") {
-      figure.className = "reference-photo full-photo";
+    if (questionIndex === 0) {
+      figure.className = "reference-photo wrist-photo";
     }
     image.src = "images/" + photo.file + ".jpg";
+    if (questionIndex === 1) {
+      image.src = "images/" + photo.file + ".png";
+      figure.className = "reference-photo undertone-photo " + photo.file;
+    }
+    if (questionIndex === 2) {
+      image.src = "images/" + photo.file + ".png";
+      figure.className = "reference-photo hair-photo " + photo.file;
+    }
+    if (questionIndex === 3) {
+      figure.className = "reference-photo eye-photo";
+    }
+    if (questionIndex === 4) {
+      image.src = "images/" + photo.file + ".png";
+      figure.className = "reference-photo metal-photo";
+    }
+    if (questionIndex === 5) {
+      figure.className = "reference-photo color-photo";
+    }
     image.alt = photo.caption;
     figure.appendChild(image);
     const caption = document.createElement("figcaption");
-    caption.textContent = photo.caption;
+    if (photo.label) {
+      const label = document.createElement("strong");
+      label.className = "undertone-label";
+      label.textContent = photo.label;
+      if (questionIndex === 2) {
+        label.className = "hair-label";
+        figure.appendChild(label);
+      } else {
+        caption.appendChild(label);
+      }
+      const description = document.createElement("p");
+      description.textContent = photo.caption;
+      caption.appendChild(description);
+    } else {
+      caption.textContent = photo.caption;
+    }
     figure.appendChild(caption);
     exampleList.appendChild(figure);
   });
@@ -505,11 +615,38 @@ function showExamples(question) {
       colors.appendChild(sample);
     });
     row.appendChild(colors);
-    const exampleName = document.createElement("span");
-    exampleName.textContent = example.name;
-    row.appendChild(exampleName);
+    if (example.description) {
+      const text = document.createElement("div");
+      const name = document.createElement("strong");
+      name.textContent = example.name;
+      const description = document.createElement("p");
+      description.textContent = example.description;
+      text.appendChild(name);
+      text.appendChild(description);
+      row.appendChild(text);
+    } else {
+      const exampleName = document.createElement("span");
+      exampleName.textContent = example.name;
+      row.appendChild(exampleName);
+    }
     exampleList.appendChild(row);
   });
+  if (question.tip) {
+    const help = document.createElement("div");
+    help.className = "hair-help";
+    const title = document.createElement("strong");
+    title.textContent = "I'm not sure?";
+    if (questionIndex === 4) {
+      help.className = "metal-help";
+      title.textContent = "Unsure";
+    }
+    const text = document.createElement("p");
+    text.textContent = question.tip;
+    help.appendChild(title);
+    help.appendChild(text);
+    exampleList.appendChild(help);
+  }
+
 }
 
 function nextQuestion() {
@@ -569,8 +706,8 @@ function findMatches() {
 
 function explainMatch(seasonIndex) {
   const clues = [];
-  // Lead with the strongest temperature clue, then mention contrast and brightness.
-  const temperatureQuestions = [1, 5, 0, 2, 3];
+  // Use a temperature clue and the answer about bright colors.
+  const temperatureQuestions = [1, 4, 0, 2, 3];
   for (let i = 0; i < temperatureQuestions.length; i++) {
     const answer = answers[temperatureQuestions[i]];
     if (answer.points[seasonIndex] > 0) {
@@ -579,12 +716,10 @@ function explainMatch(seasonIndex) {
     }
   }
 
-  [4, 6].forEach((index) => {
-    const answer = answers[index];
-    if (answer.points[seasonIndex] > 0) {
-      clues.push(answer.clue);
-    }
-  });
+  const brightnessAnswer = answers[5];
+  if (brightnessAnswer.points[seasonIndex] > 0) {
+    clues.push(brightnessAnswer.clue);
+  }
 
   let clueText = clues[0];
   if (clues.length > 1) {
@@ -705,6 +840,10 @@ function updateStyling() {
   stylingAdvice.textContent = season.advice[styleIndex];
   const gallery = document.getElementById("styling-gallery");
   gallery.innerHTML = "";
+  gallery.className = "photo-grid";
+  if (styleIndex === 3) {
+    gallery.className = "photo-grid makeup-gallery";
+  }
   season.photos[styleIndex].forEach((photo) => {
     const figure = document.createElement("figure");
     figure.className = "reference-photo";
